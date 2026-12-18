@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "denoise"
+version = "0.1.0"
+description = "Lightweight Deep Learning for Low-Light Smartphone Image Denoising"
+requires-python = ">=3.10"
+# torch is intentionally not listed: use the version preinstalled on Kaggle.
+dependencies = [
+    "torchmetrics",
+    "lpips",
+    "numpy",
+    "pandas",
+    "Pillow",
+    "scipy",
+    "PyYAML",
+    "streamlit",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: long-running tests (deselect with -m 'not slow')",
+]

@@ -1,0 +1,5 @@
+# Demo model. Task 9's results table decides the final model: if C (GAN) or A wins,
+# change model_name / model_kwargs / ckpt accordingly.
+ckpt: runs/b_nafnet/best.pt   # relative paths resolve from the repository root
+model_name: nafnet_lite
+model_kwargs: {width: 16, enc_blocks: [1, 1, 2, 4], middle_blocks: 3, dec_blocks: [1, 1, 1, 1]}

@@ -1,0 +1,11 @@
+model,checkpoint,testset,params,psnr,ssim,lpips,median_ms,p90_ms,threads,cpu
+Input noisy,,test,0,27.2355,0.53929,0.59539,,,,
+A,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/a_dncnn/best.pt,test,558400,36.5497,0.87936,0.19714,1079.97,1673.36,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+B,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/b_nafnet/best.pt,test,2459123,38.056,0.92021,0.16827,244.02,301.0,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+C,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/best.pt,test,2459123,37.9986,0.92093,0.15709,248.61,321.55,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+C (best LPIPS),/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/step_6000.pt,test,2459123,37.9871,0.9211,0.14955,247.99,322.47,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+Input noisy,,test_lowlight,0,25.1817,0.43031,0.69271,,,,
+A,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/a_dncnn/best.pt,test_lowlight,558400,35.022,0.83279,0.26643,822.03,1219.11,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+B,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/b_nafnet/best.pt,test_lowlight,2459123,36.8084,0.89229,0.22079,239.65,300.58,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+C,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/best.pt,test_lowlight,2459123,36.7315,0.89321,0.20552,258.0,324.85,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+C (best LPIPS),/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/step_6000.pt,test_lowlight,2459123,36.7244,0.89331,0.19463,226.29,264.02,4,Intel(R) Xeon(R) CPU @ 2.00GHz

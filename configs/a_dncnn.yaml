@@ -1,0 +1,12 @@
+name: a_dncnn
+model: dncnn
+model_kwargs: {depth: 17, width: 64}
+patch_dir: data/patches/train
+val_dir: data/patches/val
+out_dir: runs/a_dncnn
+patch_size: 128
+batch_size: 16
+num_iters: 100000  # placeholder, overwritten after the pilot (Task 7 Step 7)
+lr: 1.0e-3
+lr_min: 1.0e-6
+seed: 42

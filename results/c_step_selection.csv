@@ -1,0 +1,4 @@
+model,checkpoint,testset,params,psnr,ssim,lpips,median_ms,p90_ms,threads,cpu
+C step_2000,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/step_2000.pt,val,2459123,40.3839,0.92853,0.21112,205.89,254.25,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+C step_4000,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/step_4000.pt,val,2459123,40.3473,0.92811,0.19945,202.96,255.32,4,Intel(R) Xeon(R) CPU @ 2.00GHz
+C step_6000,/content/drive/MyDrive/Kuliah/Tugas (smt 7) /Deep Learning/lowlight-denoising/runs/c_gan/step_6000.pt,val,2459123,40.3527,0.92801,0.19326,200.77,242.0,4,Intel(R) Xeon(R) CPU @ 2.00GHz

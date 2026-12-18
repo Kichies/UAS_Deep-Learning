@@ -1,0 +1,15 @@
+name: c_gan
+model: nafnet_lite
+model_kwargs: {width: 16, enc_blocks: [1, 1, 2, 4], middle_blocks: 3, dec_blocks: [1, 1, 1, 1]}
+patch_dir: data/patches/train
+val_dir: data/patches/val
+out_dir: runs/c_gan
+patch_size: 128
+batch_size: 16
+num_iters: 20000  # fine-tuning budget; revisit after model B is trained
+lr: 1.0e-4
+lr_min: 1.0e-6
+seed: 42
+init_from: runs/b_nafnet/best.pt
+lambda_adv: 1.0e-3
+d_kwargs: {base: 64, n_layers: 3}
